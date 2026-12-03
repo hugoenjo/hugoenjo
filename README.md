@@ -26,15 +26,32 @@ I like implementing algorithms from scratch, testing them properly and documenti
 ### 🏠 [Housing Price Predictor](https://github.com/hugoenjo/housing-price-predictor)
 Regression on the California Housing dataset with **linear and Ridge regression implemented from scratch in NumPy**.
 - Batch gradient descent, L2 regularization and a custom scaler
+- Compared against polynomial features and a tuned Random Forest: **R² = 0.80 on the held-out test set**
 - Leakage-free train / validation / test workflow with model selection
-- Evaluation with MSE, MAE, R² and residual diagnostics
-- Unit-tested, modular code
+- Trained model served through a **FastAPI** REST API
+- 47 unit tests running on GitHub Actions
 
 ### ❌⭕ [Tic-Tac-Toe Minimax](https://github.com/hugoenjo/tic-tac-toe-minimax)
-Terminal tic-tac-toe against an **unbeatable AI** using the Minimax algorithm, with an alpha-beta pruning version in a separate branch.
-- Recursive game-tree search
-- Prefers faster wins and delays losses
-- Pure Python, no dependencies
+Terminal tic-tac-toe against an **unbeatable AI**, optimized with alpha-beta pruning, move ordering, a transposition table and board symmetries.
+- **549,945 → 241 nodes** searched for the first move, with the same optimal result
+- Verified against a reference Minimax on all 5,478 legal positions
+- Pure Python, no dependencies, tested in CI
+
+---
+
+## 🎓 Certifications
+
+Completion badges from **Claude Academy (Anthropic)**, November 2026 — each link verifies the badge:
+
+| Course | Badge |
+|---|---|
+| Building with the Claude API | [Verify](https://academy.claude.com/badges/eaef8d07-2842-4794-9c00-4d3538944333) |
+| Claude Code in Action | [Verify](https://academy.claude.com/badges/b45f49f2-c675-4d2b-8825-2a28b0e493db) |
+| Claude with Amazon Bedrock | [Verify](https://academy.claude.com/badges/c9e735cb-4d0c-4625-b842-62a5acebe64f) |
+| Claude on Google Cloud (Vertex AI) | [Verify](https://academy.claude.com/badges/4de21838-9c2c-4777-8104-2112d90036f4) |
+| AI Fluency: Framework and Foundations | [Verify](https://academy.claude.com/badges/747f3f7b-54da-42d7-a1b3-2d3b44153312) |
+| Claude Code 101 | [Verify](https://academy.claude.com/badges/0454063d-1a36-44ca-8bdc-3e0c1913bf80) |
+| Claude 101 | [Verify](https://academy.claude.com/badges/34e764b7-4f71-49f1-ae19-6950ec954d9d) |
 
 ---
 
