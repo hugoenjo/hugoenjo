@@ -23,6 +23,13 @@ I like implementing algorithms from scratch, testing them properly and documenti
 
 ## 🚀 Featured projects
 
+### 🧠 [Neural Network from Scratch](https://github.com/hugoenjo/neural-network-from-scratch)
+A neural-network library written **from scratch in NumPy** — no PyTorch or TensorFlow — trained on handwritten digits.
+- Backpropagation, ReLU / tanh / sigmoid, softmax cross-entropy, L2 regularization
+- SGD, Momentum and Adam optimizers implemented by hand
+- Gradients **verified numerically** against finite differences
+- **96.9 % test accuracy** (vs. 95.6 % for a logistic-regression baseline), 28 tests in CI
+
 ### 🏠 [Housing Price Predictor](https://github.com/hugoenjo/housing-price-predictor)
 Regression on the California Housing dataset with **linear and Ridge regression implemented from scratch in NumPy**.
 - Batch gradient descent, L2 regularization and a custom scaler
