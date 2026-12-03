@@ -6,7 +6,7 @@ I like implementing algorithms from scratch, testing them properly and documenti
 
 🔍 **Currently looking for:** internships / junior roles in Machine Learning & AI
 🌱 **Currently learning:** deep learning (neural networks, optimization, PyTorch)
-🗣️ **Languages:** Spanish (native) · English
+🗣️ **Languages:** Spanish (native) · English (C1)
 
 ---
 
