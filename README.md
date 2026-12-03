@@ -40,4 +40,5 @@ Terminal tic-tac-toe against an **unbeatable AI** using the Minimax algorithm, w
 
 ## 📫 Contact
 
+- LinkedIn: [Hugo Enjo Collar](https://www.linkedin.com/in/hugo-enjo-collar-9700ab454/)
 - Email: [hugoenjo.ia@outlook.es](mailto:hugoenjo.ia@outlook.es)
