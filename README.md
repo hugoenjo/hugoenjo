@@ -40,5 +40,4 @@ Terminal tic-tac-toe against an **unbeatable AI** using the Minimax algorithm, w
 
 ## 📫 Contact
 
-- LinkedIn: [linkedin.com/in/YOUR-PROFILE](https://linkedin.com/in/YOUR-PROFILE)
-- Email: your.email@example.com
+- Email: [hugoenjo.ia@outlook.es](mailto:hugoenjo.ia@outlook.es)
