@@ -60,6 +60,8 @@ Completion badges from **Claude Academy (Anthropic)**, November 2026 — each li
 | Claude Code 101 | [Verify](https://academy.claude.com/badges/0454063d-1a36-44ca-8bdc-3e0c1913bf80) |
 | Claude 101 | [Verify](https://academy.claude.com/badges/34e764b7-4f71-49f1-ae19-6950ec954d9d) |
 
+Also completed: **Business English: Listening and Communication Skills – Part 1** (Santander Open Academy).
+
 ---
 
 ## 📫 Contact
