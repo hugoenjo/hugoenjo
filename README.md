@@ -38,6 +38,18 @@ Regression on the California Housing dataset with **linear and Ridge regression 
 - Trained model served through a **FastAPI** REST API
 - 47 unit tests running on GitHub Actions
 
+### 🌳 [Decision Trees & Random Forests from Scratch](https://github.com/hugoenjo/decision-tree-from-scratch)
+**CART trees and random forests implemented from scratch in NumPy**, for classification and regression.
+- Vectorized split search (sorting + cumulative sums), Gini / entropy / variance, bootstrap, out-of-bag score
+- Same predictions as scikit-learn's tree; forest at **96.5 % accuracy** on breast cancer (mean of 10 splits) vs. 96.1 % for scikit-learn
+- Split finder verified against a brute-force search, 21 tests in CI
+
+### 🔵 [K-means & PCA from Scratch](https://github.com/hugoenjo/kmeans-pca-from-scratch)
+Unsupervised learning **from scratch in NumPy**: PCA via the SVD, k-means with k-means++, silhouette and adjusted Rand index.
+- PCA matches scikit-learn to 1e-16; 21 of 64 components keep 90 % of the variance of handwritten digits
+- K-means within 0.04 % of scikit-learn's inertia; honest study of when k-means++ helps (and when it doesn't)
+- Colour quantization of a photo, 20 tests in CI
+
 ### ❌⭕ [Tic-Tac-Toe Minimax](https://github.com/hugoenjo/tic-tac-toe-minimax)
 Terminal tic-tac-toe against an **unbeatable AI**, optimized with alpha-beta pruning, move ordering, a transposition table and board symmetries.
 - **549,945 → 241 nodes** searched for the first move, with the same optimal result
