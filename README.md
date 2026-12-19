@@ -4,6 +4,8 @@
 
 I like implementing algorithms from scratch, testing them properly and documenting what works, what doesn't, and why.
 
+Every project below follows the same rules: the core algorithm is written by hand, with no library doing the real work, it is **checked against a reference** (scikit-learn, finite differences or a brute-force search), it has **unit tests running in CI**, and the README reports the numbers honestly, including when a difference is just noise.
+
 🔍 **Currently looking for:** internships / junior roles in Machine Learning & AI
 🌱 **Currently learning:** deep learning (neural networks, optimization, PyTorch)
 🗣️ **Languages:** Spanish (native) · English (C1)
@@ -72,7 +74,14 @@ Completion badges from **Claude Academy (Anthropic)**, November 2026 — each li
 | Claude Code 101 | [Verify](https://academy.claude.com/badges/0454063d-1a36-44ca-8bdc-3e0c1913bf80) |
 | Claude 101 | [Verify](https://academy.claude.com/badges/34e764b7-4f71-49f1-ae19-6950ec954d9d) |
 
-Also completed: **Business English: Listening and Communication Skills – Part 1** (Santander Open Academy).
+Also from **Santander Open Academy** (January 2026): *Domina la IA con Gemini* and *Prompting responsable*, both with certificate. In progress: *Business English: Listening and Communication Skills – Part 1*.
+
+---
+
+## 🤖 Background
+
+- **Python course** at Algorithmics, since October 2025 (certificate expected in 2027).
+- **Robotics** with LEGO Mindstorms at the Modelbot academy for about three years, including competitions.
 
 ---
 
